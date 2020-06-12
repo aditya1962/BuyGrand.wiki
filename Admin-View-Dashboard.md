@@ -22,6 +22,12 @@ The dashboard page is used as the homepage for the admin view. The page consists
  
 ### Data Processing Overview
 
+The data processing workflow for this page is shown in the image below:
+
+![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/dashboard-data%20processing%20architecture.png)
+
+As shown on page load complete in the index.aspx page in the Admin view the page requests a web service in the ServiceApplication to send data required for the dashboard and the chart. It in turn requests the Read Replica database to send data using stored procedures. The Read Replica database is used since only values are read from the database.
+ 
 ### Features
 
 ### Demos
