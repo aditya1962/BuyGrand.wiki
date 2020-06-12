@@ -30,6 +30,9 @@ As shown on page load complete in the index.aspx page in the Admin view the page
  
 ### Features
 
+1. View dashboard 
+2. View sales in chart
+
 ### Demos
 
 
