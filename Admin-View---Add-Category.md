@@ -15,18 +15,18 @@ The data processing workflow for this page is shown in the image below:
 
 ![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/add%20category-data%20processing%20architecture.png)
 
-As shown in the image, on page load a service reference to the Category web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases. On page load a list of categories and their key details are loaded in a filter and pagination view. Then the user has the option for editing and deleting a specific category. As in load on click event of these buttons (Edit and Delete) the service reference is called which in turn calls stored procedures with required parameters to update the user. 
+As shown in the image, on page load a service reference to the Category web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases. On page load a list of categories and their key details are loaded in a filter and pagination view. Then the user has the option for editing and deleting a specific category. As in load on click event of these buttons (Edit and Delete) the service reference is called which in turn calls stored procedures with required parameters to update the view. 
 
 There are two databases used in this page. The BuyGrandAdminRR (or Read Replica) database is used for only reading data and the other database BuyGrandAdmin is used for all other operations such as inserting, updating and deleting data. 
 
 ### Features
 
 1. **Add category -**  As per the database architecture of both Admin databases each category is linked to one or more subcategories. Therefore, to add a category a subcategory must be added. 
-2. **View category details -** On page load the following content for each category is loaded in a table. Additionally, pagination is enabled with filters starting from 25 per page.
+2. **View category details -** On page load the following content for each category is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
       * Category Name
       * Number of subcategories
       * Number of items for that category
-      * Buttons for edit and delete that category and view list of subcategories for that category
+      * Buttons to edit and delete that category and to view list of subcategories for that category
 3. **Edit category -** Given the new category name, login username and login password a category name could be edited
 4. **Delete category -** Given the login username and login password a category could be deleted
 5. **View subcategories -** Subcategories for a category could be viewed as a list loaded using AJAX requests to a middle .NET script which in turn retrieves data using the Category web service.
