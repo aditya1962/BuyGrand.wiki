@@ -7,7 +7,7 @@
 
 ### Basic Overview
 
-This page serves the admin to add a category to the system. Additionally, on page load all categories and their counts are displayed. The user has the ability to edit and delete a category given their correct login credentials. As per the database architecture in the Admin databases a category is linked to one or more subcategories. Therefore, when adding a 
+This page serves the admin to add a category to the system. Additionally, on page load all categories and their counts are displayed. The admin has the ability to edit and delete a category given their correct login credentials. Additionally, the admin also has the ability to view subcategories for a specific category. 
 
 ### Data Processing Overview
 
@@ -20,6 +20,17 @@ As shown in the image, on page load a service reference to the Category web serv
 There are two databases used in this page. The BuyGrandAdminRR (or Read Replica) database is used for only reading data and the other database BuyGrandAdmin is used for all other operations such as inserting, updating and deleting data. 
 
 ### Features
+
+1. **Add category -**  As per the database architecture of both Admin databases each category is linked to one or more subcategories. Therefore, to add a category a subcategory must be added. 
+2. **View category details -** On page load the following content for each category is loaded in a table. Additionally, pagination is enabled with filters starting from 25 per page.
+      * Category Name
+      * Number of subcategories
+      * Number of items for that category
+      * Buttons for edit and delete that category and view list of subcategories for that category
+3. **Edit category -** Given the new category name, login username and login password a category name could be edited
+4. **Delete category -** Given the login username and login password a category could be deleted
+5. **View subcategories -** Subcategories for a category could be viewed as a list loaded using AJAX requests to a middle .NET script which in turn retrieves data using the Category web service.
+
 
 ### Demos
 
