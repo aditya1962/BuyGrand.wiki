@@ -1,9 +1,9 @@
 ## Table of Contents
 
-1. [Basic Overview](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-basic-overview)
-2. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-data-processing-overview)
-3. [Features](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-features)
-4. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-demos)
+1. [Basic Overview](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Manage-Seller#user-content-basic-overview)
+2. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Manage-Seller#user-content-data-processing-overview)
+3. [Features](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Manage-Seller#user-content-features)
+4. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Manage-Seller#user-content-demos)
 
 ### Basic Overview
 
