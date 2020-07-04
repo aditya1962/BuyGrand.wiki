@@ -15,13 +15,11 @@ The data processing workflow for this page is shown in the image below:
 
 ![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/add%20sub%20category-data%20processing%20architecture.png)
 
-As shown in the image, on page load a service reference to the Subcategories web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases.
+As shown in the image, on page load complete a service reference to the ManageSeller web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases.
 
-On page load a list of categories are displayed from a drop down list. Then the admin can type a subcategory name and add that to the system.
+On page load a list of sellers along with their username, name, email address, and their country are displayed in a filter and pagination view. 
 
-Additionally, on page load a list of subcategories for a chosen category (from a list of categories) and their key details are loaded in a filter and pagination view. The admin can view subcategories for other categories by selecting that category and filtering the results. 
-
-Then the admin has the option for editing and deleting a specific sub category. As in load, on click event of these buttons (Edit and Delete) the service reference is called which in turn calls stored procedures with required parameters to update the view. 
+Then the admin has the option for deleting a specific seller and send an email to a seller using smtp. Currently, the Gmail email server is used. In the ~/Email.cs file of the application repository all email server configurations are stored. The user can switch to any other server changing these configurations. As in load, on click event of these buttons (Delete and Send Email) the service reference is called which in turn calls stored procedures with required parameters to update the view. 
 
 There are two databases used in this page. The BuyGrandAdminRR (or Read Replica) database is used for only reading data and the other database BuyGrandAdmin is used for all other operations such as inserting, updating and deleting data. 
 
