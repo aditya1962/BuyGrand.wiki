@@ -7,7 +7,7 @@
 
 ### Basic Overview
 
-This page serves the admin to add a sub category to the system. On page load all sub categories for a selected category from a list of categories and their counts are displayed. The admin has the ability to edit and delete a sub category given their correct login credentials. 
+This page serves the admin to manage sellers in the system. On page load details about sellers such as their username, name, email address, and their country are displayed. The admin has the ability to delete a seller and send an email to them (using smtp) given their correct login credentials. 
 
 ### Data Processing Overview
 
