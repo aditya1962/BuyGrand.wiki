@@ -25,15 +25,14 @@ There are two databases used in this page. The BuyGrandAdminRR (or Read Replica)
 
 ### Features
 
-1. **Add subcategory -**  As per the database architecture of both Admin databases each subcategory is linked to one category. Therefore, to add a subcategory a category from a list of categories must be chosen. 
-2. **View subcategory details -** On page load the following content for each subcategory for a chosen category is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
-      * Category ID 
-      * Sub Category Name
-      * Number of items for that subcategory
-      * Buttons to edit and delete that subcategory 
-3. **Edit subcategory -** Given the new subcategory name, login username and login password a subcategory name could be edited
-4. **Delete subcategory -** Given the login username and login password a subcategory could be deleted
-5. **Search subcategories -** Subcategories for a category could be filtered and searched by choosing a category.
+1. **View sellers details -** On page load the following content for each seller is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
+      * Username
+      * Name
+      * Email address
+      * Country
+      * Buttons to delete the seller and send an email to the seller
+2. **Delete seller -** Given the login username and login password a seller could be deleted
+5. **Send email -** An email could be sent to a seller with a message and subject 
 
 
 ### Demos
