@@ -7,7 +7,7 @@
 
 ### Basic Overview
 
-This page serves the admin to manage sellers in the system. On page load details about sellers such as their username, name, email address, and their country are displayed. The admin has the ability to delete a seller and send an email to them (using smtp) given their correct login credentials. 
+This page serves the admin to view feedback sent by users (clients and sellers). On page load feedback details such as feedback ID, feedback, username, role and the submitted date are displayed. The admin has the ability to send a feedback back to the user given their correct login credentials. 
 
 ### Data Processing Overview
 
