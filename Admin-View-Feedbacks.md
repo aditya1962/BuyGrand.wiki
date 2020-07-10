@@ -25,14 +25,14 @@ There are two databases used in this page. The BuyGrandAdminRR (or Read Replica)
 
 ### Features
 
-1. **View sellers details -** On page load the following content for each seller is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
+1. **View feedback details -** On page load the following content for each feedback is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
+      * Feedback ID
+      * Feedback
       * Username
-      * Name
-      * Email address
-      * Country
-      * Buttons to delete the seller and send an email to the seller
-2. **Delete seller -** Given the login username and login password a seller could be deleted
-5. **Send email -** An email could be sent to a seller with a message and subject 
+      * Role 
+      * Submitted date
+      * Send feedback buttons
+2. **Send feedback -** A feedback could be sent back to the sender
 
 
 ### Demos
