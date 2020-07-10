@@ -13,7 +13,7 @@ This page serves the admin to view sales in the system. The admin has the abilit
 
 The data processing workflow for this page is shown in the image below:
 
-![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/manage-seller-data%20processing%20architecture.png)
+![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/view-sales-data%20processing%20architecture.png)
 
 As shown in the image, on click of View button the start date and end date provided by the user is used to call the View Sales web service in the ServiceApplicationBuyGrandAdmin. This web service in turn calls the sp_generatesalesdata stored procedure in the database. Data returned is then sent back to the Admin view where a RDLC report is created.
 
