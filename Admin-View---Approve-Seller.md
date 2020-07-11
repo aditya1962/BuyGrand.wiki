@@ -14,7 +14,7 @@ This page serves the admin to add a sub category to the system. On page load all
 
 The usual data processing overview for other pages is to validate the user before performing an operation. For example, before editing category, before sending an email the username and the password of the user is validated. However, for approving sellers this operation seems redundant. Therefore, state management is used as shown in the following image:
 
-
+![States](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/states%20for%20approve%20seller.png)
 
 ### Data Processing Overview
 
