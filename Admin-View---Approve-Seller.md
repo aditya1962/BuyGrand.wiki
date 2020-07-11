@@ -1,13 +1,20 @@
 ## Table of Contents
 
 1. [Basic Overview](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-basic-overview)
-2. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-data-processing-overview)
-3. [Features](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-features)
-4. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-demos)
+2. [States] (https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#states)
+3. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-data-processing-overview)
+4. [Features](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-features)
+5. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category#user-content-demos)
 
 ### Basic Overview
 
 This page serves the admin to add a sub category to the system. On page load all sub categories for a selected category from a list of categories and their counts are displayed. The admin has the ability to edit and delete a sub category given their correct login credentials. 
+
+### States
+
+The usual data processing overview for other pages is to validate the user before performing an operation. For example, before editing category, before sending an email the username and the password of the user is validated. However, for approving sellers this operation seems redundant. Therefore, state management is used as shown in the following image:
+
+
 
 ### Data Processing Overview
 
