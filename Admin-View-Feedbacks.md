@@ -13,7 +13,7 @@ This page serves the admin to view feedback sent by users (clients and sellers).
 
 The data processing workflow for this page is shown in the image below:
 
-![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/manage-seller-data%20processing%20architecture.png)
+![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/feedbacks-data%20processing%20architecture.png)
 
 As shown in the image, on page load complete a service reference to the Feedbacks web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases.
 
