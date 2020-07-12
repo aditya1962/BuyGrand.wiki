@@ -20,7 +20,7 @@ As shown in the image when the page loads initially the application checks wheth
 
 The state management in this page occurs using enums in .NET. The following snippet shows how the states are stored within the code:
 
-```
+```c#
 public partial class ApproveSeller : System.Web.UI.Page
 {
        ...
