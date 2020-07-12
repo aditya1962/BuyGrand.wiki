@@ -12,9 +12,27 @@ This page serves the admin to add a sub category to the system. On page load all
 
 ### States
 
-The usual data processing overview for other pages is to validate the user before performing an operation. For example, before editing category, before sending an email the username and the password of the user is validated. However, for approving sellers this operation seems redundant. Therefore, state management is used as shown in the following image:
+The usual data processing overview for other pages is to validate the user before performing an operation. For example, the username and the password of the user is validated before editing a category, before sending an email etc. However, for approving sellers this operation seems redundant. Therefore, state management is used as shown in the following image:
 
 ![States](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/states%20for%20approve%20seller.png)
+
+As shown in the image when the page loads initially the application checks whether the admin has validated to approve sellers. If not a validate button is displayed. Upon click of this button a modal is pop up where the username and the password is captured and validated. If the validation is successful, the state is set to validated and the page is reloaded. Upon reload the state is checked and if it is validated then the list of sellers who have not been approved are displayed. If the validation is unsuccessful then an error message is displayed and the state is set to invalidated. 
+
+The state management in this page occurs using enums in .NET. The following snippet shows how the states are stored within the code:
+
+```
+public partial class ApproveSeller : System.Web.UI.Page
+{
+       ...
+        public enum State
+        {
+            Validated,
+            Unvalidated,
+            Invalidated
+        }
+       ...
+}
+```
 
 ### Data Processing Overview
 
