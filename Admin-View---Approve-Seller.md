@@ -8,7 +8,7 @@
 
 ### Basic Overview
 
-This page serves the admin to add a sub category to the system. On page load all sub categories for a selected category from a list of categories and their counts are displayed. The admin has the ability to edit and delete a sub category given their correct login credentials. 
+This page serves the admin to approve sellers. When a seller registers in the seller view the status of that seller is stored as unapproved. The seller cannot authorize for system resources until the admin approves the seller. The admin has the ability to approve a seller given their correct login credentials. 
 
 ### States
 
