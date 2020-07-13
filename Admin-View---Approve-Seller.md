@@ -40,7 +40,7 @@ The data processing workflow for this page is shown in the image below:
 
 ![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/approve-seller-data%20processing%20architecture.png)
 
-As shown in the image, on page pre load state management is used to check whether the admin has validated to perform seller approvals. If validated, a list of sellers is loaded using the ApproveSeller web service in the ServiceApplicationBuyGrandAdmin application. By this way the admin does not require redundant validations at each approval. If it is the initial load a message to validate with a button which pop up a modal with username and password is displayed. At this state the state of the page is set to "unvalidated" On admin input the username and password is validated using the ~/Data/DataAccess.cs functions and the state is either set to "validated" (if correct) or "invalidated" (if incorrect). If "invalidated" an error message is displayed. Else, the page is reloaded. 
+As shown in the image, on page pre load state management is used to check whether the admin has validated to perform seller approvals. If validated, a list of sellers is loaded using the ApproveSeller web service in the ServiceApplicationBuyGrandAdmin application. By this way the admin does not require redundant validations at each approval. If it is the initial load a message to validate with a button which pop up a modal with username and password is displayed. At this state the state of the page is set to "unvalidated". On admin input the username and password is validated using the ~/Data/DataAccess.cs functions and the state is either set to "validated" (if correct) or "invalidated" (if incorrect). If "invalidated" an error message is displayed. Else, the page is reloaded. 
 
 AJAX is used to prevent the page from refreshing while repeatedly approving users. This way user experience is maintained and a successful approval message is displayed at every approval. During the process an intermediate code is used to bridge the AJAX request with the ApproveSeller web reference. 
 
@@ -48,16 +48,14 @@ There are two databases used in this page. The BuyGrandAdminRR (or Read Replica)
 
 ### Features
 
-1. **Add subcategory -**  As per the database architecture of both Admin databases each subcategory is linked to one category. Therefore, to add a subcategory a category from a list of categories must be chosen. 
-2. **View subcategory details -** On page load the following content for each subcategory for a chosen category is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
-      * Category ID 
-      * Sub Category Name
-      * Number of items for that subcategory
-      * Buttons to edit and delete that subcategory 
-3. **Edit subcategory -** Given the new subcategory name, login username and login password a subcategory name could be edited
-4. **Delete subcategory -** Given the login username and login password a subcategory could be deleted
-5. **Search subcategories -** Subcategories for a category could be filtered and searched by choosing a category.
-
+1. **View seller details -** On page load the following content for each seller is loaded in a table. Additionally, pagination is enabled with filters starting from 25 items per page.
+      * Username 
+      * Name
+      * Country
+      * Gender
+      * Email address
+      * Button to approve the seller
+2. **Approve seller -** An unapproved seller could be approved
 
 ### Demos
 
