@@ -40,13 +40,9 @@ The data processing workflow for this page is shown in the image below:
 
 ![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/approve-seller-data%20processing%20architecture.png)
 
-As shown in the image, on page load a service reference to the Subcategories web service in the ServiceApplication project is made. With this reference the Admin view can pass data from and to databases.
+As shown in the image, on page pre load state management is used to check whether the admin has validated to perform seller approvals. If validated, a list of sellers is loaded using the ApproveSeller web service in the ServiceApplicationBuyGrandAdmin application. By this way the admin does not require redundant validations at each approval. If it is the initial load a message to validate with a button which pop up a modal with username and password is displayed. At this state the state of the page is set to "unvalidated" On admin input the username and password is validated using the ~/Data/DataAccess.cs functions and the state is either set to "validated" (if correct) or "invalidated" (if incorrect). If "invalidated" an error message is displayed. Else, the page is reloaded. 
 
-On page load a list of categories are displayed from a drop down list. Then the admin can type a subcategory name and add that to the system.
-
-Additionally, on page load a list of subcategories for a chosen category (from a list of categories) and their key details are loaded in a filter and pagination view. The admin can view subcategories for other categories by selecting that category and filtering the results. 
-
-Then the admin has the option for editing and deleting a specific sub category. As in load, on click event of these buttons (Edit and Delete) the service reference is called which in turn calls stored procedures with required parameters to update the view. 
+AJAX is used to prevent the page from refreshing while repeatedly approving users. This way user experience is maintained and a successful approval message is displayed at every approval. During the process an intermediate code is used to bridge the AJAX request with the ApproveSeller web reference. 
 
 There are two databases used in this page. The BuyGrandAdminRR (or Read Replica) database is used for only reading data and the other database BuyGrandAdmin is used for all other operations such as inserting, updating and deleting data. 
 
