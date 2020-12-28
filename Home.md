@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/aditya1962/BuyGrand/blob/master/Order_Application_Java/Logo.png" alt="logo"></p>
+<p align="center"><img src="https://github.com/aditya1962/BuyGrand/blob/master/assets/images/Logo.png" alt="logo"></p>
 
 This is the homepage for all wiki pages for BuyGrand.
 
