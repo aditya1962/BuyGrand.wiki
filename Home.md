@@ -17,7 +17,7 @@ BuyGrand consists of three sub systems. You can find the wiki pages for these vi
 2. Customer View
 3. Seller View
    <ul>
-      <!--<li><a href="https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Dashboard-(Index-page)">Dashboard</a></li>-->
+      <li><a href="https://github.com/aditya1962/BuyGrand/wiki/Seller-View---Dashboard">Dashboard</a></li>
       <li><a href="https://github.com/aditya1962/BuyGrand/wiki/Seller-View---Add-Product">Add Product</a> </li>
       <!--<li><a href="https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Add-Sub-Category">Add Sub Category</a> </li>
       <li><a href="https://github.com/aditya1962/BuyGrand/wiki/Admin-View---Approve-Seller">Approve Seller </li>
