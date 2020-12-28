@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/aditya1962/BuyGrand/blob/master/assets/images/Logo.png" alt="logo"></p>
 
-This is the homepage for all wiki pages for BuyGrand.
+This is the homepage of all wiki pages of BuyGrand.
 
 BuyGrand consists of three sub systems. You can find the wiki pages for these views here:
 
