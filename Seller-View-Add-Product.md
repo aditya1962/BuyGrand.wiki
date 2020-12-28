@@ -12,7 +12,7 @@ This page serves a seller to add a product to the system. On page load all categ
 
 The data processing workflow for this page is shown in the image below:
 
-![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/add%20category-data%20processing%20architecture.png)
+![Data Processing Workflow](https://github.com/aditya1962/BuyGrand/blob/master/assets/wiki/seller-view/add%20product-data%20processing%20architecture.png)
 
 As shown in the image, on page load a service reference to the AddProduct web service in the ServiceApplicationBuyGrandSeller project is made. With this reference the Seller view can pass data from and to databases. On page load a list of categories and their subcategories are displayed. Then the user has the option for adding a product.  
 
