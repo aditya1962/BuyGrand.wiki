@@ -16,7 +16,7 @@ The data processing workflow for this page is shown in the image below:
 
 As shown in the image, on page load a service reference to the AddProduct web service in the ServiceApplicationBuyGrandSeller project is made. With this reference the Seller view can pass data from and to databases. On page load a list of categories and their subcategories are displayed. Then the user has the option for adding a product.  
 
-The BuyGrandSeller database is used as data is only is inserted in this page. 
+Both the BuyGrandSeller database and the BuyGrandSellerReadReplica databases are used. 
 
 ### Demos
 
