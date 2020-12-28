@@ -8,3 +8,4 @@
       <li><a href="https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Manage-Seller">Manage Sellers</a> </li>
       <li><a href="https://github.com/aditya1962/BuyGrand/wiki/Admin-View-View-Sales">View Sales</a> </li>
     </ul>
+2. Seller View Pages
