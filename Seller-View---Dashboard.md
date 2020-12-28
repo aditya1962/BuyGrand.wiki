@@ -1,9 +1,9 @@
 ## Table of Contents
 
-1. [Basic Overview](https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Dashboard#user-content-basic-overview)
-2. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Dashboard#user-content-data-processing-overview)
-3. [Features](https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Dashboard#user-content-features)
-4. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Admin-View-Dashboard#user-content-demos)
+1. [Basic Overview](https://github.com/aditya1962/BuyGrand/wiki/Seller-View-Dashboard#user-content-basic-overview)
+2. [Data processing architecture](https://github.com/aditya1962/BuyGrand/wiki/Seller-View-Dashboard#user-content-data-processing-overview)
+3. [Features](https://github.com/aditya1962/BuyGrand/wiki/Seller-View-Dashboard#user-content-features)
+4. [Demos](https://github.com/aditya1962/BuyGrand/wiki/Seller-View-Dashboard#user-content-demos)
 
 ### Basic Overview
 
@@ -23,7 +23,7 @@ The dashboard page is used as the homepage for the seller view. The page consist
 
 The data processing workflow for this page is shown in the image below:
 
-![Data Processing Workflow](https://raw.githubusercontent.com/aditya1962/BuyGrand/master/assets/wiki/admin-view/dashboard-data%20processing%20architecture.png)
+![Data Processing Workflow](https://github.com/aditya1962/BuyGrand/blob/master/assets/wiki/seller-view/dashboard-data%20processing%20architecture.png)
 
 As shown on page load complete in the index.aspx page in the Seller view the page requests a web service in the ServiceApplicationBuyGrandSeller to send data required for the dashboard and the chart. It in turn requests the Read Replica database to send data using stored procedures. The Read Replica database is used since only values are read from the database.
  
